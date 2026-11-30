@@ -39,14 +39,4 @@ typedef struct {
     uint64_t start_offset;
 } FileRequest;
 
-// 하트비트 메시지
-typedef struct {
-    uint64_t received_offset;
-} Heartbeat;
-
-// 오류 메시지
-typedef struct {
-    uint32_t error_code;
-} ErrorPayload;
-
 #pragma pack(pop)

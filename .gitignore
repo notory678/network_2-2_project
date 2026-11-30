@@ -1,0 +1,7 @@
+*.o
+*.out
+a.out
+server
+client
+.vscode/
+.DS_Store
